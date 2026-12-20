@@ -1,58 +1,62 @@
-# Hi there, I'm MK 👋
+# 你好，我是学姐（Kevin） 👋
 
-> 刘天 · Game Producer in the making ✨
-
----
-
-## 🙋 About Me
-
-- 🎮 Passionate about **games** and **crossdressing**
-- 💄 Currently learning how to do makeup
-- 🎯 Dream: become a **Game Producer**
-- 🤖 Skilled in using **AI** and **Unity**
-- ℹ️ Name: 刘天 / Liutian / MK学姐 / 茅坑姐姐 / MKforU / Kevin M.K. / 拜托！我可是沈肉肉🥩！！！
+> 刘天 · 正在成长中的游戏制作人 ✨
 
 ---
 
-## 🎓 Education
+## 🙋 关于我
 
-**上海应用技术大学 (Shanghai Institute of Technology, SIT)**
-- 专业：计算机科学与技术 (Computer Science and Technology)
-
----
-
-## 💼 Work Experience
-
-| 公司 | |
-|------|--|
-| 黑岩星球（编外人员） |非正式经历（长期）|
-| 上海游牛 |2026.4.13 - 至今|
-| 哔哩哔哩（Bilibili） |2025.9.15 - 2026.4.10|
-| 萤之森 |2024.6.11 - 2025.9.12|
-| 英雄体育（VSPO） |2024.5|
-| 恺英网络 |2024.4|
+- 🎮 热爱 **游戏** 和 **女装**
+- 💄 正在学习化妆中
+- 🎯 目标：成为一名 **游戏制作人**
+- 🤖 熟练使用 **AI**、**Unity**
+- ℹ️ 称呼：刘天 / 学姐（MK学姐 / 茅坑姐姐） / Kevin / Kevin M.K. / MKforU
+- 🥩 喜欢 **沈肉肉**（常用 ID：`拜托！我可是沈肉肉🥩！！！`）
 
 ---
 
-## 🎮 Projects
+## 🎓 教育背景
+
+**上海应用技术大学**
+- 专业：计算机科学与技术
+
+---
+
+## 💼 工作经历
+
+| 公司 | 时间 |
+|------|------|
+| 黑岩星球（编外人员） | 非正式经历（长期） |
+| 上海游牛 | 2026.4.13 - 至今 |
+| 哔哩哔哩（Bilibili） | 2025.9.15 - 2026.4.10 |
+| 萤之森 | 2024.6.11 - 2025.9.12 |
+| 英雄体育（VSPO） | 2024.5 |
+| 恺英网络 | 2024.4 |
+
+---
+
+## 🎮 参与项目
 
 - **《嗨嗨游园趴》**（弹幕玩法） — 2024 年抖音嘉年华十佳玩法
 - **《音舞光年》**（音舞社交手游）
 - **《音舞光年（待定）》**（抖音社交弹幕玩法）
-- **《失恋玩家》**（Steam互动影游）
-- **《盛夏的我们》**（Steam互动影游）
+- **[《失恋玩家》](https://store.steampowered.com/app/4005300/%E5%A4%B1%E6%81%8B%E7%8E%A9%E5%AE%B6/)**（Steam 互动影游）
+- **[《盛夏的我们》](https://store.steampowered.com/app/4767430/%E7%9B%9B%E5%A4%8F%E7%9A%84%E6%88%91%E4%BB%AC/)**（Steam 互动影游）
+- **[《SOS！恋爱~操控》](https://store.steampowered.com/app/4654450/SOS%E6%81%8B%E7%88%B1%E6%93%8D%E6%8E%A7/)**（Steam 互动影游）
 
 ---
 
-## 🏆 Game Honors
+## 🏆 成就与荣誉
 
 - 🔫 **Apex Legends** — 猎杀
 - ⚔️ **VALORANT（无畏契约）** — 赋能
-- 💗 **失恋玩家** - 超级大R，有唯一全员to签t恤，多张佳宜亲签物料与to签
+- 💗 **失恋玩家** — 超级大R，拥有唯一全员 to 签 T 恤，多张佳宜亲签物料与 to 签
+- 💝 **SOS！恋爱~操控** — 唯一无偿赞助
+- 🥩 **蕞红沈肉肉** — 直播间管理员，16 级灯牌大粉，线下见面 2 次
 
 ---
 
-## 🔗 Links
+## 🔗 联系我
 
 - 💻 [GitHub](https://github.com/MKforU)
 - 🎮 [Steam](https://steamcommunity.com/id/LoveGEMdzq/)
@@ -60,4 +64,4 @@
 
 ---
 
-*Feel free to connect with me!*
+*欢迎来找我玩、一起聊游戏～*
